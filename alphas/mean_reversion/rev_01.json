@@ -1,0 +1,12 @@
+{
+  "id": "rev_01",
+  "type": "mean_reversion",
+  "description": "Fade stocks that deviated most from 20-day mean price",
+  "expression": "-rank(close / ts_mean(close, 20) - 1)",
+  "universe": "TOP3000",
+  "region": "USA",
+  "neutralization": "subindustry",
+  "decay": 2,
+  "truncation": 0.1,
+  "tags": ["mean_reversion", "price", "short-term"]
+}

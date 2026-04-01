@@ -1,0 +1,12 @@
+{
+  "id": "data_04",
+  "type": "data",
+  "description": "Long stocks with high short interest and rising price momentum — short squeeze setup",
+  "expression": "rank(ts_delta(close, 5)) * rank(-ts_mean(volume, 10) / ts_mean(volume, 60))",
+  "universe": "TOP3000",
+  "region": "USA",
+  "neutralization": "market",
+  "decay": 3,
+  "truncation": 0.1,
+  "tags": ["short-interest", "float", "squeeze", "momentum"]
+}

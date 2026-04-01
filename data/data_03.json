@@ -1,0 +1,12 @@
+{
+  "id": "data_03",
+  "type": "data",
+  "description": "Long low-turnover stocks relative to sector peers — illiquidity premium signal",
+  "expression": "rank(-ts_mean(volume * close, 5) / ts_mean(volume * close, 60))",
+  "universe": "TOP3000",
+  "region": "USA",
+  "neutralization": "subindustry",
+  "decay": 5,
+  "truncation": 0.1,
+  "tags": ["turnover", "liquidity", "illiquidity-premium", "long-term"]
+}

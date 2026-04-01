@@ -1,0 +1,12 @@
+{
+  "id": "data_01",
+  "type": "data",
+  "description": "Rank stocks by abnormal volume relative to 60-day baseline — short high-surge names",
+  "expression": "-rank(ts_mean(volume, 5) / ts_mean(volume, 60))",
+  "universe": "TOP3000",
+  "region": "USA",
+  "neutralization": "market",
+  "decay": 0,
+  "truncation": 0.1,
+  "tags": ["volume", "liquidity", "short-term"]
+}

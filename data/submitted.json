@@ -1,0 +1,60 @@
+{
+  "submitted": [
+    {
+      "id": "fund_01",
+      "type": "fundamental",
+      "status": "pending",
+      "submitted_at": null,
+      "notes": ""
+    },
+    {
+      "id": "rev_01",
+      "type": "mean_reversion",
+      "status": "pending",
+      "submitted_at": null,
+      "notes": ""
+    },
+    {
+      "id": "mom_01",
+      "type": "momentum",
+      "status": "pending",
+      "submitted_at": null,
+      "notes": ""
+    },
+    {
+      "id": "vol_01",
+      "type": "volume",
+      "status": "pending",
+      "submitted_at": null,
+      "notes": ""
+    },
+    {
+      "id": "data_01",
+      "type": "data",
+      "status": "pending",
+      "submitted_at": null,
+      "notes": "Volume surge vs 60-day baseline"
+    },
+    {
+      "id": "data_02",
+      "type": "data",
+      "status": "pending",
+      "submitted_at": null,
+      "notes": "OHLC intraday range compression"
+    },
+    {
+      "id": "data_03",
+      "type": "data",
+      "status": "pending",
+      "submitted_at": null,
+      "notes": "Turnover / illiquidity premium"
+    },
+    {
+      "id": "data_04",
+      "type": "data",
+      "status": "pending",
+      "submitted_at": null,
+      "notes": "Short squeeze setup"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "fund_01",
+  "type": "fundamental",
+  "description": "Value alpha: rank stocks by sales-to-EV ratio",
+  "expression": "rank(sales / enterprise_value)",
+  "universe": "TOP3000",
+  "region": "USA",
+  "neutralization": "sector",
+  "decay": 10,
+  "truncation": 0.1,
+  "tags": ["fundamental", "value", "long-term"]
+}

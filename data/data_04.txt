@@ -1,0 +1,1 @@
+rank(ts_delta(close, 5)) * rank(-ts_mean(volume, 10) / ts_mean(volume, 60))

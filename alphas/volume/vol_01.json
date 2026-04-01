@@ -1,0 +1,12 @@
+{
+  "id": "vol_01",
+  "type": "volume",
+  "description": "Short stocks with recent volume surge vs 20-day average",
+  "expression": "-rank(ts_mean(volume, 5) / ts_mean(volume, 20))",
+  "universe": "TOP3000",
+  "region": "USA",
+  "neutralization": "market",
+  "decay": 0,
+  "truncation": 0.1,
+  "tags": ["volume", "liquidity", "short-term"]
+}

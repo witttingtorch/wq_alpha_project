@@ -1,0 +1,1 @@
+rank(-ts_mean(volume * close, 5) / ts_mean(volume * close, 60))

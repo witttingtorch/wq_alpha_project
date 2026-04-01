@@ -1,0 +1,12 @@
+{
+  "id": "mom_01",
+  "type": "momentum",
+  "description": "20-day return momentum ranked cross-sectionally",
+  "expression": "rank(ts_mean(returns, 20))",
+  "universe": "TOP3000",
+  "region": "USA",
+  "neutralization": "industry",
+  "decay": 4,
+  "truncation": 0.1,
+  "tags": ["momentum", "price", "short-term"]
+}

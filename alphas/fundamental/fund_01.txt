@@ -1,0 +1,1 @@
+rank(sales / enterprise_value)

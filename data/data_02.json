@@ -1,0 +1,12 @@
+{
+  "id": "data_02",
+  "type": "data",
+  "description": "Short stocks with compressed intraday range relative to recent history — low volatility precedes mean reversion",
+  "expression": "-rank(ts_mean((high - low) / close, 5) / ts_mean((high - low) / close, 20))",
+  "universe": "TOP3000",
+  "region": "USA",
+  "neutralization": "industry",
+  "decay": 2,
+  "truncation": 0.1,
+  "tags": ["price", "ohlc", "volatility", "mean-reversion"]
+}
